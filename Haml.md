@@ -5,7 +5,7 @@ Installing Haml in rails: `gem install haml`
 To change erb files in the app/views folder of a rails project you can run the following command which changes the extension from erb to haml: `app/views/account/login.html.erb → app/views/account/login.html.haml`
 
 # Tags #
-Write a tag by using the percent sign and then the name of the tag. This works for %strong, %body, %html, %p, %ul, %li etc. You do not need to close the tag as you would in standard html. Because <div> is such a common element, a tag without a name defaults to a div.
+Write a tag by using the percent sign and then the name of the tag. This works for %strong, %body, %html, %p, %ul, %li etc. You do not need to close the tag as you would in standard html. Because `<div>` is such a common element, a tag without a name defaults to a div.
 
 # Indentation #
 Haml uses indentation to bring the individual elements to represent the HTML structure. A tag's children are indented beneath than the parent tag. Inentation is VERY important in haml. It must be consistent within a given document. Hard tabs and spaces can't be mixed, and the same number of tabs or spaces must be used throughout.
