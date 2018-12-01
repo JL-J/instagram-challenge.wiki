@@ -11,7 +11,7 @@ Write a tag by using the percent sign and then the name of the tag. This works f
 Haml uses indentation to bring the individual elements to represent the HTML structure. A tag's children are indented beneath than the parent tag. Inentation is VERY important in haml. It must be consistent within a given document. Hard tabs and spaces can't be mixed, and the same number of tabs or spaces must be used throughout.
 
 # Attributes #
-Adding a class or an id to a tag is very simple in haml and it uses the same notation as used in CSS i.e. # for if and . for classes. Therefore:
+Adding a class or an id to a tag is very simple in haml and it uses the same notation as used in CSS i.e. # for id and . for classes. Therefore:
 `<div class='content'>Hello, World!</div>` -> `.content Hello, World!`
 
 # Embedding Ruby code into Haml documents # 
