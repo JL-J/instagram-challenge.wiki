@@ -5,9 +5,9 @@ Run the generator `rails generate simple_form:install` or if using bootstrap `ra
 
 # Simple Form and Bootstrap Resources #
 
-[Git hub documentation](https://github.com/rafaelfranca/simple_form-bootstrap)
+[GitHub documentation](https://github.com/rafaelfranca/simple_form-bootstrap)
 
-[Video turoial](https://www.youtube.com/watch?v=4_4mEtlmAZ8)
+[Video tutorial](https://www.youtube.com/watch?v=4_4mEtlmAZ8)
 
 # How to use #
 By default simple_form contains label, hints, errors and the input itself when creating forms. 
